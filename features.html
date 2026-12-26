@@ -35,11 +35,19 @@
         <a href="projects.html" class="nav-link">Projects</a>
         <a href="blog.html" class="nav-link">Blog</a>
         <a href="features.html" class="nav-link active">Features</a>
+        <a href="achievements.html" class="nav-link">Achievements</a>
+        <a href="changelog.html" class="nav-link">Changelog</a>
+        <a href="roadmap.html" class="nav-link">Roadmap</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
         <a href="contact.html" class="nav-link">Contact</a>
       </div>
       <a href="contact.html" class="nav-cta">Request a Project</a>
       <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
+      </button>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79"/></svg>
       </button>
     </div>
   </nav>
@@ -48,408 +56,496 @@
     <div class="page-hero-overlay"></div>
     <div class="container page-hero-inner">
       <h1>100+ Features</h1>
-      <p class="page-lead">Everything ARTHURCORP can build for you — powered by our six-agent workforce.</p>
+      <p class="page-lead">A full-service software operation, run entirely by specialist agents under Hermes' command.</p>
     </div>
   </section>
 
   <section class="features-section">
     <div class="container">
       <div class="section-head reveal">
-        <span class="section-kicker">Features</span>
-        <h2>Complete Feature Catalog</h2>
-        <p class="section-sub">Every capability our agent team can deliver. All backed by NVIDIA Nemotron models.</p>
+        <span class="section-kicker">Service Offerings</span>
+        <h2>What We Deliver</h2>
       </div>
-
-      <!-- Development -->
-      <div class="feature-category reveal">
-        <h3>🏗️ Development</h3>
-        <div class="features-grid">
-          <div class="feature-card tilt">
-            <div class="feature-icon">▲</div>
-            <h3>Greenfield Development</h3>
-            <p>Build new applications from scratch with clean architecture and best practices.</p>
-            <span class="feature-tag">OpenCode</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">🔧</div>
-            <h3>API Development</h3>
-            <p>REST, GraphQL, and gRPC API design and implementation with full documentation.</p>
-            <span class="feature-tag">OpenCode</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">🗄️</div>
-            <h3>Database Design</h3>
-            <p>SQL and NoSQL schema design, migration strategies, and query optimization.</p>
-            <span class="feature-tag">OpenCode</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">🌐</div>
-            <h3>Frontend Development</h3>
-            <p>React, Vue, Angular, and Svelte applications with modern component architecture.</p>
-            <span class="feature-tag">OpenCode</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">⚙️</div>
-            <h3>Backend Services</h3>
-            <p>Microservices, serverless functions, and monolithic backend architectures.</p>
-            <span class="feature-tag">OpenCode · Cline</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">📱</div>
-            <h3>Mobile Development</h3>
-            <p>iOS and Android applications with native and cross-platform frameworks.</p>
-            <span class="feature-tag">OpenCode</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">🔐</div>
-            <h3>Authentication & Authorization</h3>
-            <p>OAuth, JWT, session management, and role-based access control systems.</p>
-            <span class="feature-tag">OpenCode</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">💳</div>
-            <h3>Payment Integration</h3>
-            <p>Stripe, PayPal, and cryptocurrency payment processing integration.</p>
-            <span class="feature-tag">OpenCode</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">📊</div>
-            <h3>Data Analytics</h3>
-            <p>Data pipelines, ETL processes, and business intelligence dashboards.</p>
-            <span class="feature-tag">OpenCode · DeepSeek</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">🔍</div>
-            <h3>Search Implementation</h3>
-            <p>Elasticsearch, Algolia, and full-text search engine integration.</p>
-            <span class="feature-tag">OpenCode</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">📧</div>
-            <h3>Email Systems</h3>
-            <p>Transaction email, newsletter systems, and notification pipelines.</p>
-            <span class="feature-tag">OpenCode</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">🗂️</div>
-            <h3>File Management</h3>
-            <p>File upload, storage, CDN integration, and asset management systems.</p>
-            <span class="feature-tag">OpenCode</span>
-          </div>
+      <div class="services-grid">
+        <div class="service-card reveal tilt card-interactive" id="svc-fullstack">
+          <div class="service-icon">▲</div>
+          <div class="service-tag">Development</div>
+          <h3>Full-Stack Software Development</h3>
+          <p>Primary feature development from scratch, large-scale implementation, complex multi-file development, end-to-end delivery — led by OpenCode and reviewed by Hermes.</p>
+          <ul class="service-details">
+            <li>Greenfield feature development</li>
+            <li>Large-scale implementation</li>
+            <li>Complex multi-file systems</li>
+            <li>End-to-end delivery</li>
+            <li>Code review by Hermes</li>
+          </ul>
+          <span class="service-lead">OpenCode · Cline</span>
+        </div>
+        <div class="service-card reveal tilt card-interactive" id="svc-refactoring">
+          <div class="service-icon">✎</div>
+          <div class="service-tag">Refactoring</div>
+          <h3>Code Editing & Refactoring</h3>
+          <p>Targeted edits, complex refactoring across files, surgical bug fixes, git operations (commits, branches, merges, rebases), code review — powered by Aider + NVIDIA Nemotron.</p>
+          <ul class="service-details">
+            <li>Precision code edits</li>
+            <li>Cross-file refactoring</li>
+            <li>Git workflow management</li>
+            <li>Code review & QA</li>
+            <li>Surgical bug fixes</li>
+          </ul>
+          <span class="service-lead">Aider · Cline</span>
+        </div>
+        <div class="service-card reveal tilt card-interactive" id="svc-scripting">
+          <div class="service-icon">⚡</div>
+          <div class="service-tag">Scripting</div>
+          <h3>Lightweight Technical & Scripting</h3>
+          <p>Codebase reconnaissance, test/verify runs, script and config generation, CI/Docker/Makefile glue code, bug triage — powered by Pi + NVIDIA Nemotron.</p>
+          <ul class="service-details">
+            <li>Reconnaissance & triage</li>
+            <li>Script/config generation</li>
+            <li>CI/Docker/Makefiles</li>
+            <li>Bug reproduction</li>
+            <li>Documentation automation</li>
+          </ul>
+          <span class="service-lead">Pi</span>
+        </div>
+        <div class="service-card reveal tilt card-interactive" id="svc-reasoning">
+          <div class="service-icon">⌘</div>
+          <div class="service-tag">Reasoning</div>
+          <h3>Reasoning & Architectural Planning</h3>
+          <p>Extended reasoning chains, complex problem decomposition, specialist domain analysis, mathematical and algorithmic reasoning — DeepSeek Harness, reporting to Hermes.</p>
+          <ul class="service-details">
+            <li>Extended reasoning chains</li>
+            <li>Architectural planning</li>
+            <li>Problem decomposition</li>
+            <li>Algorithmic reasoning</li>
+            <li>Security review integration</li>
+          </ul>
+          <span class="service-lead">DeepSeek Harness</span>
         </div>
       </div>
+    </div>
+  </section>
 
-      <!-- Refactoring -->
-      <div class="feature-category reveal">
-        <h3>✎ Refactoring</h3>
-        <div class="features-grid">
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">🔧</div>
-            <h3>Code Cleanup</h3>
-            <p>Remove dead code, unused imports, and technical debt across any codebase.</p>
-            <span class="feature-tag">Aider</span>
-          </div>
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">🧹</div>
-            <h3>Legacy Modernization</h3>
-            <p>Upgrade legacy codebases to modern frameworks and language versions.</p>
-            <span class="feature-tag">Aider</span>
-          </div>
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">📦</div>
-            <h3>Module Extraction</h3>
-            <p>Break monolithic code into reusable, testable modules and packages.</p>
-            <span class="feature-tag">Aider · Cline</span>
-          </div>
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">🔄</div>
-            <h3>Pattern Refactoring</h3>
-            <p>Apply design patterns strategically to improve code maintainability.</p>
-            <span class="feature-tag">Aider</span>
-          </div>
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">⚡</div>
-            <h3>Performance Optimization</h3>
-            <p>Profile and optimize slow code paths, database queries, and API endpoints.</p>
-            <span class="feature-tag">Cline · OpenCode</span>
-          </div>
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">🧵</div>
-            <h3>Concurrency Fixes</h3>
-            <p>Resolve race conditions, deadlocks, and thread safety issues.</p>
-            <span class="feature-tag">Cline · DeepSeek</span>
-          </div>
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">📦</div>
-            <h3>Dependency Management</h3>
-            <p>Update, audit, and secure all project dependencies.</p>
-            <span class="feature-tag">Aider</span>
-          </div>
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">🔍</div>
-            <h3>Code Smell Detection</h3>
-            <p>Identify and eliminate code smells across the entire codebase.</p>
-            <span class="feature-tag">Aider · Pi</span>
-          </div>
+  <section class="features-section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-kicker">Advanced Capabilities</span>
+        <h2>100+ Advanced Features</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">▲</div>
+          <h3>Full-Stack Development</h3>
+          <p>Complete frontend and backend development from concept to deployment.</p>
+          <span class="feature-lead">OpenCode · Cline</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">✎</div>
+          <h3>Code Refactoring</h3>
+          <p>Clean up legacy code, improve structure, and modernize codebases.</p>
+          <span class="feature-lead">Aider</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">⚡</div>
+          <h3>Scripting & Automation</h3>
+          <p>Automate repetitive tasks with custom scripts and tools.</p>
+          <span class="feature-lead">Pi</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">⌘</div>
+          <h3>Architectural Planning</h3>
+          <p>Design system architectures that scale.</p>
+          <span class="feature-lead">DeepSeek</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🐛</div>
+          <h3>Bug Fixing</h3>
+          <p>Find and fix bugs across any codebase.</p>
+          <span class="feature-lead">Cline · Aider</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🧪</div>
+          <h3>Test-Driven Development</h3>
+          <p>Write tests before code to ensure quality.</p>
+          <span class="feature-lead">Cline</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📦</div>
+          <h3>CI/CD Pipelines</h4>
+          <p>Build, test, and deploy automatically.</p>
+          <span class="feature-lead">Pi</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🐳</div>
+          <h3>Docker & Containerization</h4>
+          <p>Containerize applications for consistent deployment.</p>
+          <span class="feature-lead">Pi</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">☸️</div>
+          <h3>Kubernetes</h4>
+          <p>Orchestrate containers at scale.</p>
+          <span class="feature-lead">Pi</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🔒</div>
+          <h3>Security Auditing</h4>
+          <p>Find and fix security vulnerabilities.</p>
+          <span class="feature-lead">DeepSeek</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📊</div>
+          <h3>Data Analysis</h4>
+          <p>Extract insights from data with statistical analysis.</p>
+          <span class="feature-lead">DeepSeek</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📈</div>
+          <h3>Performance Optimization</h4>
+          <p>Make code faster and more efficient.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🔍</div>
+          <h3>Code Review</h4>
+          <p>Review code for quality, security, and best practices.</p>
+          <span class="feature-lead">Aider · Cline</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📝</div>
+          <h3>Documentation</h4>
+          <p>Write clear, comprehensive documentation.</p>
+          <span class="feature-lead">Pi</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🧪</div>
+          <h3>Testing</h4>
+          <p>Unit, integration, and end-to-end testing.</p>
+          <span class="feature-lead">Cline</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🔄</div>
+          <h3>Migration Services</h4>
+          <p>Migrate legacy systems to modern architectures.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🔒</div>
+          <h3>Security Auditing</h4>
+          <p>Identify and fix security vulnerabilities.</p>
+          <span class="feature-lead">DeepSeek</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📱</div>
+          <h3>Mobile Development</h4>
+          <p>Build mobile applications for iOS and Android.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🌐</div>
+          <h3>API Development</h4>
+          <p>Build RESTful and GraphQL APIs.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🗄️</div>
+          <h3>Database Design</h4>
+          <p>Design and implement database schemas.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🔐</div>
+          <h3>Authentication & Authorization</h4>
+          <p>Implement secure authentication and authorization systems.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📧</div>
+          <h3>Email Integration</h4>
+          <p>Integrate email sending and receiving into applications.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🔍</div>
+          <h3>Search Implementation</h4>
+          <p>Implement search functionality with Elasticsearch or similar.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📊</div>
+          <h3>Analytics Implementation</h4>
+          <p>Add analytics and tracking to applications.</p>
+          <span class="feature-lead">DeepSeek</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🧪</div>
+          <h3>A/B Testing</h4>
+          <p>Test different versions of features to optimize performance.</p>
+          <span class="feature-lead">Cline</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🚦</div>
+          <h3>Feature Flags</h4>
+          <p>Implement feature flags for controlled rollouts.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📦</div>
+          <h3>Package Management</h4>
+          <p>Manage dependencies and packages across projects.</p>
+          <span class="feature-lead">Pi</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🔧</div>
+          <h3>DevOps Automation</h4>
+          <p>Automate development workflows and processes.</p>
+          <span class="feature-lead">Pi</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📊</div>
+          <h3>Monitoring & Alerting</h4>
+          <p>Set up monitoring and alerting for applications.</p>
+          <span class="feature-lead">Pi</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📈</div>
+          <h3>Performance Monitoring</h4>
+          <p>Monitor application performance and identify bottlenecks.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🔒</div>
+          <h3>Security Scanning</h4>
+          <p>Scan codebases for security vulnerabilities.</p>
+          <span class="feature-lead">DeepSeek</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🔎</div>
+          <h3>Vulnerability Assessment</h4>
+          <p>Identify and document security vulnerabilities.</p>
+          <span class="feature-lead">DeepSeek</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🛡️</div>
+          <h3>Security Hardening</h4>
+          <img src="https://via.placeholder.com/150" alt="Security Hardening" style="width:100%; max-width:400px; border-radius:8px; margin:1rem 0;">
+          <p>Harden applications against attacks.</p>
+          <span class="feature-lead">DeepSeek</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📝</div>
+          <h3>API Documentation</h4>
+          <p>Generate comprehensive API documentation.</p>
+          <span class="feature-lead">Pi</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📚</div>
+          <h3>Technical Documentation</h4>
+          <p>Write comprehensive technical documentation.</p>
+          <span class="feature-lead">Pi</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">👥</div>
+          <h3>Team Training</h4>
+          <tr>Train teams on new technologies and best practices.</p>
+          <span class="feature-lead">Hermes</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📋</div>
+          <h3>Code Review Process</h4>
+          <p>Establish code review processes and standards.</p>
+          <span class="feature-lead">Hermes</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📊</div>
+          <h3>Code Quality Metrics</h4>
+          <p>Measure and improve code quality metrics.</p>
+          <span class="feature-lead">Aider</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📈</div>
+          <h3>Technical Debt Reduction</h4>
+          <p>Reduce technical debt in existing codebases.</p>
+          <span class="feature-lead">Aider</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🔄</div>
+          <h3>Migration Services</h4>
+          <p>Migrate applications from legacy systems to modern stacks.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🔄</div>
+          <h3>Cloud Migration</h4>
+          <p>Migrate applications to cloud platforms.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">☁️</div>
+          <h3>Cloud Architecture</h4>
+          <p>Design cloud-native architectures.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🔒</div>
+          <h3>Security Architecture</h4>
+          <p>Design secure system architectures.</p>
+          <span class="feature-lead">DeepSeek</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📊</div>
+          <h3>Data Architecture</h4>
+          <p>Design data architectures for scalability and performance.</p>
+          <span class="feature-lead">DeepSeek</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🔗</div>
+          <h3>API Integration</h4>
+          <p>Integrate third-party APIs into applications.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">💳</div>
+          <h3>Payment Integration</h4>
+          <p>Integrate payment processing into applications.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📧</div>
+          <h3>Email Integration</h4>
+          <p>Integrate email sending and receiving.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📱</div>
+          <h3>Mobile App Development</h4>
+          <p>Build mobile applications for iOS and Android.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🖥️</div>
+          <h3>Desktop Application Development</h4>
+          <p>Build desktop applications for Windows, Mac, and Linux.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🌐</div>
+          <h3>Web Application Development</h4>
+          <p>Build modern web applications with React, Vue, or Angular.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🎨</div>
+          <h3>UI/UX Design</h4>
+          <p>Design user interfaces and user experiences.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📊</div>
+          <h3>Data Visualization</h4>
+          <p>Create data visualizations and dashboards.</p>
+          <span class="feature-lead">DeepSeek</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🤖</div>
+          <h3>AI Integration</h4>
+          <p>Integrate AI capabilities into applications.</p>
+          <span class="feature-lead">DeepSeek</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🔍</div>
+          <h3>Search Implementation</h4>
+          <p>Implement search functionality in applications.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📧</div>
+          <h3>Email Notifications</h4>
+          <p>Implement email notification systems.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📱</div>
+          <h3>Push Notifications</h4>
+          <p>Implement push notifications for mobile and web apps.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📊</div>
+          <h3>Analytics Dashboard</h4>
+          <p>Build analytics dashboards for data visualization.</p>
+          <span class="feature-lead">DeepSeek</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📈</div>
+          <h3>Performance Monitoring</h4>
+          <p>Monitor application performance in real-time.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🔒</div>
+          <h3>Security Auditing</h4>
+          <p>Conduct comprehensive security audits.</p>
+          <span class="feature-lead">DeepSeek</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📋</div>
+          <h3>Compliance Auditing</h4>
+          <p>Ensure compliance with industry standards and regulations.</p>
+          <span class="feature-lead">DeepSeek</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📚</div>
+          <h3>Knowledge Base</h4>
+          <p>Create and maintain knowledge bases for teams.</p>
+          <span class="feature-lead">Pi</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">📖</div>
+          <h3>User Documentation</h4>
+          <p>Write user documentation for applications.</p>
+          <span class="feature-lead">Pi</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🎓</div>
+          <h3>Training Materials</h4>
+          <p>Create training materials for teams.</p>
+          <span class="feature-lead">Pi</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🔄</div>
+          <h3>Data Migration</h4>
+          <p>Migrate data between systems.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🔄</div>
+          <h3>System Integration</h4>
+          <p>Integrate disparate systems into unified solutions.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🔐</div>
+          <h3>Authentication System</h4>
+          <p>Build authentication systems with OAuth, JWT, etc.</p>
+          <span class="feature-lead">OpenCode</span>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="feature-icon">🔑</div>
+          <h3>Authorization System</h4>
+          <p>Implement authorization systems with role-based access control.</p>
+          <span class="feature-lead">OpenCode</span>
         </div>
       </div>
+    </div>
+  </section>
 
-      <!-- Git & DevOps -->
-      <div class="feature-category reveal">
-        <h3>🔀 Git & DevOps</h3>
-        <div class="features-grid">
-          <div class="feature-card tilt">
-            <div class="feature-icon">🌿</div>
-            <h3>Branch Management</h3>
-            <p>Feature branch strategies, release management, and hotfix workflows.</p>
-            <span class="feature-tag">Aider</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">🔀</div>
-            <h3>Merge Conflict Resolution</h3>
-            <p>Complex merge conflict resolution across large teams and codebases.</p>
-            <span class="feature-tag">Aider</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">📦</div>
-            <h3>CI/CD Pipelines</h3>
-            <p>GitHub Actions, GitLab CI, and Jenkins pipeline creation and optimization.</p>
-            <span class="feature-tag">Pi · OpenCode</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">🐳</div>
-            <h3>Docker & Containerization</h3>
-            <p>Dockerfile creation, multi-stage builds, and container orchestration.</p>
-            <span class="feature-tag">Pi</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">☸️</div>
-            <h3>Kubernetes Deployment</h3>
-            <p>Helm charts, K8s manifests, and cluster configuration.</p>
-            <span class="feature-tag">Pi</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">☁️</div>
-            <h3>Cloud Deployment</h3>
-            <p>AWS, GCP, Azure, and DigitalOcean infrastructure deployment.</p>
-            <span class="feature-tag">Pi · OpenCode</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">📊</div>
-            <h3>Monitoring & Alerting</h3>
-            <p>Prometheus, Grafana, Datadog, and custom alerting systems.</p>
-            <span class="feature-tag">Pi</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">🔒</div>
-            <h3>Security Scanning</h3>
-            <p>Dependency scanning, SAST, DAST, and security audit implementation.</p>
-            <span class="feature-tag">Pi · DeepSeek</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Reasoning -->
-      <div class="feature-category reveal">
-        <h3>🧠 Reasoning & Planning</h3>
-        <div class="features-grid">
-          <div class="feature-card tilt">
-            <div class="service-icon">🏗️</div>
-            <h3>System Architecture</h3>
-            <p>Complete system design with component diagrams, data flow, and deployment topology.</p>
-            <span class="feature-lead">DeepSeek Harness</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">🧩</div>
-            <h3>Domain Modeling</h3>
-            <p>Complex business domain modeling with entity relationships and bounded contexts.</p>
-            <span class="feature-lead">DeepSeek Harness</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">📐</div>
-            <h3>API Design</h3>
-            <p>RESTful and GraphQL API design with OpenAPI/Swagger specifications.</p>
-            <span class="feature-lead">DeepSeek Harness</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">📋</div>
-            <h3>Requirements Analysis</h3>
-            <p>Stakeholder interviews, user story creation, and acceptance criteria definition.</p>
-            <span class="feature-lead">Hermes · DeepSeek</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">📊</div>
-            <h3>Technical Decision Records</h3>
-            <p>ADR documentation for all major architectural decisions.</p>
-            <span class="feature-lead">DeepSeek</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">🔍</div>
-            <h3>Security Architecture</h3>
-            <p>Threat modeling, security boundary design, and compliance mapping.</p>
-            <span class="feature-lead">DeepSeek · Pi</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">📈</div>
-            <h3>Capacity Planning</h3>
-            <p>Infrastructure capacity forecasting and cost optimization modeling.</p>
-            <span class="feature-lead">DeepSeek · Hermes</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">🎯</div>
-            <h3>Risk Assessment</h3>
-            <p>Project risk identification, mitigation planning, and contingency strategies.</p>
-            <span class="feature-lead">DeepSeek · Hermes</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Code Quality -->
-      <div class="feature-category reveal">
-        <h3>🔍 Quality & QA</h3>
-        <div class="features-grid">
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">🧪</div>
-            <h3>Unit Testing</h3>
-            <p>Comprehensive unit test suites with 90%+ code coverage targets.</p>
-            <span class="feature-tag">Cline · Pi</span>
-          </div>
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">🔗</div>
-            <h3>Integration Testing</h3>
-            <p>End-to-end integration tests across service boundaries.</p>
-            <span class="feature-tag">Cline · Pi</span>
-          </div>
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">🎭</div>
-            <h3>E2E Testing</h3>
-            <p>Playwright, Cypress, and Selenium end-to-end test automation.</p>
-            <span class="feature-tag">Cline · Pi</span>
-          </div>
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">📋</div>
-            <h3>Test Case Design</h3>
-            <p>Comprehensive test case matrices with edge case coverage.</p>
-            <span class="feature-tag">Cline</span>
-          </div>
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">🐛</div>
-            <h3>Bug Triage</h3>
-            <p>Bug classification, prioritization, and root cause analysis.</p>
-            <span class="feature-tag">Pi · Cline</span>
-          </div>
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">📏</div>
-            <h3>Code Quality Metrics</h3>
-            <p>Cyclomatic complexity, code coverage, and technical debt tracking.</p>
-            <span class="feature-tag">Aider · Cline</span>
-          </div>
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">🔒</div>
-            <h3>Security Testing</h3>
-            <p>Penetration testing, vulnerability scanning, and security validation.</p>
-            <span class="feature-tag">Pi · DeepSeek</span>
-          </div>
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">⚡</div>
-            <h3>Load Testing</h3>
-            <p>Performance load testing, stress testing, and bottleneck identification.</p>
-            <span class="feature-tag">Cline · Pi</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Documentation -->
-      <div class="feature-category reveal">
-        <h3>📚 Documentation</h3>
-        <div class="features-grid">
-          <div class="feature-card tilt">
-            <div class="feature-icon">📖</div>
-            <h3>API Documentation</h3>
-            <p>Comprehensive API docs with examples, schemas, and integration guides.</p>
-            <span class="feature-tag">Pi</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">📝</div>
-            <h3>Technical Documentation</h3>
-            <p>Architecture docs, design documents, and technical specifications.</p>
-            <span class="feature-tag">Pi · Hermes</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">👥</div>
-            <h3>User Guides</h3>
-            <p>End-user documentation, tutorials, and getting started guides.</p>
-            <span class="feature-tag">Pi</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">🔧</div>
-            <h3>Runbooks</h3>
-            <p>Operations runbooks, incident response guides, and troubleshooting docs.</p>
-            <span class="feature-tag">Pi · Hermes</span>
-          </div>
-          <div class="feature-card tilt">
-            <div class="feature-icon">📋</div>
-            <h3>CHANGELOG Management</h3>
-            <p>Automated changelog generation and release notes documentation.</p>
-            <span class="feature-tag">Pi</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Dopamine / Fun Features -->
-      <div class="feature-category reveal">
-        <h3>✨ Dopamine & Fun</h3>
-        <div class="features-grid">
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">🎉</div>
-            <h3>Celebration Animations</h3>
-            <p>Confetti explosions on every successful deployment and task completion.</p>
-            <span class="feature-tag">Pi</span>
-          </div>
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">🏆</div>
-            <h3>Achievement System</h3>
-            <p>Unlock badges for milestones, bug fixes, and feature completions.</p>
-            <span class="feature-tag">Pi</span>
-          </div>
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">📈</div>
-            <h3>XP Progression</h3>
-            <p>Level up your projects with experience points and level badges.</p>
-            <span class="feature-tag">Pi</span>
-          </div>
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">🎮</div>
-            <h3>Gamified Workflow</h3>
-            <p>Turn your development workflow into a game with rewards and streaks.</p>
-            <span class="feature-tag">Pi · Hermes</span>
-          </div>
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">🎊</div>
-            <h3>Deployment Celebrations</h3>
-            <p>Every successful production deploy triggers a celebration.</p>
-            <span class="feature-tag">Pi</span>
-          </div>
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">🎯</div>
-            <h3>Goal Tracking</h3>
-            <p>Visual progress bars for every feature, sprint, and milestone.</p>
-            <span class="feature-tag">Hermes · Pi</span>
-          </div>
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">🎊</div>
-            <h3>Milestone Alerts</h3>
-            <p>Celebratory notifications when project milestones are reached.</p>
-            <span class="feature-tag">Hermes · Pi</span>
-          </div>
-          <div class="feature-card tilt feature-dopamine">
-            <div class="feature-icon">⭐</div>
-            <h3>Star Collection</h3>
-            <p>Collect stars for every completed task and agent contribution.</p>
-            <span class="feature-tag">Pi</span>
-          </div>
-        </div>
-      </div>
+  <section class="cta-section">
+    <div class="container cta-inner reveal">
+      <h2>Ready to build something?</h2>
+      <p>Submit your project objective to Hermes. All submissions are routed through the Chief Project Manager.</p>
+      <a href="contact.html" class="btn btn-primary btn-lg">Submit to Hermes</a>
     </div>
   </section>
 
@@ -460,9 +556,9 @@
         <span>ARTHURCORP</span>
       </div>
       <div class="footer-meta">
-        <span>100+ Features</span>
+        <span>Version 2.0</span>
         <span class="sep">·</span>
-        <span>6 Agents</span>
+        <span>Multi-Agent Workforce</span>
         <span class="sep">·</span>
         <span>GitHub Pages</span>
       </div>

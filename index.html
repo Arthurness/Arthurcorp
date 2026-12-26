@@ -20,6 +20,8 @@
 
   <a href="#main-content" class="skip-link">Skip to content</a>
 
+  <div id="confetti-container"></div>
+
   <nav class="navbar" id="navbar">
     <div class="container nav-inner">
       <div class="brand">
@@ -34,7 +36,7 @@
         <a href="process.html" class="nav-link">Process</a>
         <a href="projects.html" class="nav-link">Projects</a>
         <a href="blog.html" class="nav-link">Blog</a>
-<a href="features.html" class="nav-link">Features</a>
+        <a href="features.html" class="nav-link">Features</a>
         <a href="achievements.html" class="nav-link">Achievements</a>
         <a href="changelog.html" class="nav-link">Changelog</a>
         <a href="roadmap.html" class="nav-link">Roadmap</a>
@@ -45,7 +47,7 @@
       <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
       </button>
-      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
         <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
         <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79"/></svg>
       </button>
@@ -68,21 +70,25 @@
           <a href="contact.html" class="btn btn-glow">Start a Project</a>
         </div>
         <div class="hero-stats">
-          <div class="stat">
+          <div class="stat reveal">
             <span class="stat-value">6</span>
             <span class="stat-label">Specialist Agents</span>
           </div>
-          <div class="stat">
+          <div class="stat reveal">
             <span class="stat-value">5</span>
             <span class="stat-label">A2A Endpoints</span>
           </div>
-          <div class="stat">
+          <div class="stat reveal">
             <span class="stat-value">3</span>
             <span class="stat-label">Nemotron Models</span>
           </div>
-          <div class="stat">
+          <div class="stat reveal">
             <span class="stat-value">100+</span>
             <span class="stat-label">Features</span>
+          </div>
+          <div class="stat reveal">
+            <span class="stat-value">20+</span>
+            <span class="stat-label">Blog Posts</span>
           </div>
         </div>
       </div>
@@ -140,28 +146,28 @@
         <h2>What We Deliver</h2>
       </div>
       <div class="services-grid">
-        <div class="service-card reveal tilt">
+        <div class="service-card reveal tilt card-interactive" id="svc-fullstack">
           <div class="service-icon">▲</div>
           <div class="service-tag">Development</div>
           <h3>Full-Stack Software Development</h3>
           <p>Primary feature development from scratch, large-scale implementation, complex multi-file development, end-to-end delivery — led by OpenCode and reviewed by Hermes.</p>
           <span class="service-lead">OpenCode · Cline</span>
         </div>
-        <div class="service-card reveal tilt">
+        <div class="service-card reveal tilt card-interactive" id="svc-refactoring">
           <div class="service-icon">✎</div>
           <div class="service-tag">Refactoring</div>
           <h3>Code Editing & Refactoring</h3>
           <p>Targeted edits, complex refactoring across files, surgical bug fixes, git operations (commits, branches, merges, rebases), code review — powered by Aider + NVIDIA Nemotron.</p>
           <span class="service-lead">Aider · Cline</span>
         </div>
-        <div class="service-card reveal tilt">
+        <div class="service-card reveal tilt card-interactive" id="svc-scripting">
           <div class="service-icon">⚡</div>
           <div class="service-tag">Scripting</div>
           <h3>Lightweight Technical & Scripting</h3>
           <p>Codebase reconnaissance, test/verify runs, script and config generation, CI/Docker/Makefile glue code, bug triage — powered by Pi + NVIDIA Nemotron.</p>
           <span class="service-lead">Pi</span>
         </div>
-        <div class="service-card reveal tilt">
+        <div class="service-card reveal tilt card-interactive" id="svc-reasoning">
           <div class="service-icon">⌘</div>
           <div class="service-tag">Reasoning</div>
           <h3>Reasoning & Architectural Planning</h3>

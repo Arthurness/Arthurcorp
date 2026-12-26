@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/root/ai-workspace/knowledge-operations/PROJECTS/Project Dusklight/extracted/dusklight-2.0.3/build/android-arm64/_deps/dawn_prebuilt-subbuild/CMakeFiles/dawn_prebuilt-populate"
+		},
+		{
+			"file" : "/root/ai-workspace/knowledge-operations/PROJECTS/Project Dusklight/extracted/dusklight-2.0.3/build/android-arm64/_deps/dawn_prebuilt-subbuild/CMakeFiles/dawn_prebuilt-populate.rule"
+		},
+		{
+			"file" : "/root/ai-workspace/knowledge-operations/PROJECTS/Project Dusklight/extracted/dusklight-2.0.3/build/android-arm64/_deps/dawn_prebuilt-subbuild/CMakeFiles/dawn_prebuilt-populate-complete.rule"
+		},
+		{
+			"file" : "/root/ai-workspace/knowledge-operations/PROJECTS/Project Dusklight/extracted/dusklight-2.0.3/build/android-arm64/_deps/dawn_prebuilt-subbuild/dawn_prebuilt-populate-prefix/src/dawn_prebuilt-populate-stamp/dawn_prebuilt-populate-build.rule"
+		},
+		{
+			"file" : "/root/ai-workspace/knowledge-operations/PROJECTS/Project Dusklight/extracted/dusklight-2.0.3/build/android-arm64/_deps/dawn_prebuilt-subbuild/dawn_prebuilt-populate-prefix/src/dawn_prebuilt-populate-stamp/dawn_prebuilt-populate-configure.rule"
+		},
+		{
+			"file" : "/root/ai-workspace/knowledge-operations/PROJECTS/Project Dusklight/extracted/dusklight-2.0.3/build/android-arm64/_deps/dawn_prebuilt-subbuild/dawn_prebuilt-populate-prefix/src/dawn_prebuilt-populate-stamp/dawn_prebuilt-populate-download.rule"
+		},
+		{
+			"file" : "/root/ai-workspace/knowledge-operations/PROJECTS/Project Dusklight/extracted/dusklight-2.0.3/build/android-arm64/_deps/dawn_prebuilt-subbuild/dawn_prebuilt-populate-prefix/src/dawn_prebuilt-populate-stamp/dawn_prebuilt-populate-install.rule"
+		},
+		{
+			"file" : "/root/ai-workspace/knowledge-operations/PROJECTS/Project Dusklight/extracted/dusklight-2.0.3/build/android-arm64/_deps/dawn_prebuilt-subbuild/dawn_prebuilt-populate-prefix/src/dawn_prebuilt-populate-stamp/dawn_prebuilt-populate-mkdir.rule"
+		},
+		{
+			"file" : "/root/ai-workspace/knowledge-operations/PROJECTS/Project Dusklight/extracted/dusklight-2.0.3/build/android-arm64/_deps/dawn_prebuilt-subbuild/dawn_prebuilt-populate-prefix/src/dawn_prebuilt-populate-stamp/dawn_prebuilt-populate-patch.rule"
+		},
+		{
+			"file" : "/root/ai-workspace/knowledge-operations/PROJECTS/Project Dusklight/extracted/dusklight-2.0.3/build/android-arm64/_deps/dawn_prebuilt-subbuild/dawn_prebuilt-populate-prefix/src/dawn_prebuilt-populate-stamp/dawn_prebuilt-populate-test.rule"
+		},
+		{
+			"file" : "/root/ai-workspace/knowledge-operations/PROJECTS/Project Dusklight/extracted/dusklight-2.0.3/build/android-arm64/_deps/dawn_prebuilt-subbuild/dawn_prebuilt-populate-prefix/src/dawn_prebuilt-populate-stamp/dawn_prebuilt-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"dawn_prebuilt-populate"
+		],
+		"name" : "dawn_prebuilt-populate"
+	}
+}
