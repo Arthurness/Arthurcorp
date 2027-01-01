@@ -593,6 +593,7 @@ code {
 @keyframes slideIn {
   from { transform: translateY(-10px); opacity: 0; }
   to { transform: translateY(0); opacity: 1; }
+}
 .contact-info {
   background: var(--panel); border: 1px solid var(--border);
   border-radius: var(--radius); padding: 40px 30px;
