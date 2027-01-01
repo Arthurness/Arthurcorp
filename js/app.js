@@ -11,10 +11,37 @@ const observer = new IntersectionObserver(
       }
     });
   },
-  { threshold: 0.12 }
+  { threshold: 0.1 }
 );
-
 document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+
+// ── Counter animation ───────────────────────────────────────────────
+function initCounters() {
+  const counters = document.querySelectorAll(".stat-value");
+  const counterObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const el = entry.target;
+          const target = +el.getAttribute("data-target");
+          if (!target) return;
+          let current = 0;
+          const increment = target / 60;
+          const timer = setInterval(() => {
+            current += increment;
+            if (current >= target) {
+              current = target;
+              clearInterval(timer);
+            }
+            el.textContent = Math.floor(current);
+          }, 16);
+          counterObserver.unobserve(el);
+        }
+      });
+    });
+  counters.forEach((c) => counterObserver.observe(c));
+}
+initCounters();
 
 // ── Navbar scroll & mobile toggle ───────────────────────────────────
 const navbar = document.getElementById("navbar");
@@ -67,26 +94,6 @@ themeToggle.addEventListener("click", () => {
   setTheme(isLight ? "dark" : "light");
 });
 
-// ── Feature toggles that actually work ─────────────────────────────
-(function initFeatureToggles() {
-  const toggles = document.querySelectorAll(".toggle-switch");
-  toggles.forEach(toggle => {
-    toggle.addEventListener("click", () => {
-      const active = toggle.classList.toggle("active");
-      const key = toggle.closest(".feature-toggle").querySelector("h4").textContent.trim();
-      try {
-        localStorage.setItem(`feature:${key}`, active);
-      } catch (e) {}
-    });
-    // Restore saved state
-    try {
-      const key = toggle.closest(".feature-toggle").querySelector("h4").textContent.trim();
-      const saved = localStorage.getItem(`feature:${key}`);
-      if (saved === "true") toggle.classList.add("active");
-    } catch (e) {}
-  });
-})();
-
 // ── Contact form ────────────────────────────────────────────────────
 const form = document.getElementById("contact-form");
 const submitBtn = document.getElementById("submit-btn");
@@ -116,21 +123,17 @@ function showMessage(text, kind) {
 if (form) {
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
-
     const data = {
       name: form.name.value.trim(),
       email: form.email.value.trim(),
       project: form.project.value.trim(),
       priority: form.priority.value,
     };
-
     submitBtn.disabled = true;
     btnText.style.display = "none";
     btnLoading.style.display = "inline";
     showMessage("", "");
-
     let sent = false;
-
     if (FORMSPREE_ACTION) {
       try {
         const res = await fetch(FORMSPREE_ACTION, {
@@ -147,12 +150,10 @@ if (form) {
         console.warn("Formspree send failed:", err);
       }
     }
-
     saveLocally(data);
     if (!sent) {
       showMessage("Saved locally — configure FORMSPREE_ACTION in js/app.js to forward to Hermes.", "error");
     }
-
     submitBtn.disabled = false;
     btnText.style.display = "inline";
     btnLoading.style.display = "none";
@@ -174,7 +175,6 @@ if (form) {
   const form = document.getElementById("newsletter-form");
   const message = document.getElementById("newsletter-message");
   if (!form) return;
-
   form.addEventListener("submit", (e) => {
     e.preventDefault();
     const email = form.email.value.trim();
@@ -201,13 +201,11 @@ if (form) {
       const card = btn.closest(".faq-card");
       const answer = card.querySelector(".faq-answer");
       const isOpen = answer.classList.contains("open");
-
       card.parentElement.querySelectorAll(".faq-answer.open").forEach((a) => {
         a.classList.remove("open");
         const otherBtn = a.previousElementSibling.querySelector(".faq-toggle");
         if (otherBtn) otherBtn.textContent = "▼";
       });
-
       if (!isOpen) {
         answer.classList.add("open");
         btn.textContent = "▲";
@@ -218,20 +216,69 @@ if (form) {
   });
 })();
 
-// ── Interactive card clicks ─────────────────────────────────────────
-(function initInteractiveCards() {
-  document.querySelectorAll(".feature-toggle, .feature-card, .service-card, .project-card, .blog-card").forEach(el => {
-    el.addEventListener("click", (e) => {
-      // Don't trigger on links
-      if (e.target.tagName === "A") return;
-      const link = el.querySelector("a") || el.closest("a");
-      if (link && link.getAttribute("href")) {
-        window.location.href = link.getAttribute("href");
-      } else {
-        // Visual feedback for interactive cards
-        el.style.transform = "scale(0.98)";
-        setTimeout(() => { el.style.transform = ""; }, 150);
-      }
+// ── Confetti on button clicks ───────────────────────────────────────
+(function initConfetti() {
+  const canvas = document.createElement("canvas");
+  canvas.id = "confetti-canvas";
+  canvas.style.position = "fixed";
+  canvas.style.top = "0"; canvas.style.left = "0";
+  canvas.style.width = "100%"; canvas.style.height = "100%";
+  canvas.style.pointerEvents = "none"; canvas.style.zIndex = "9999";
+  document.body.appendChild(canvas);
+  const ctx = canvas.getContext("2d");
+  canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+  window.addEventListener("resize", () => {
+    canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+  });
+  const particles = [];
+  const colors = ["#22d3ee", "#c084fc", "#f472b6", "#4ade80", "#fbbf24"];
+  class Particle {
+    constructor() {
+      this.x = Math.random() * canvas.width;
+      this.y = Math.random() * canvas.height;
+      this.vx = (Math.random() - 0.5) * 10;
+      this.vy = (Math.random() - 0.5) * 10;
+      this.size = Math.random() * 6 + 2;
+      this.alpha = Math.random() * 0.5 + 0.5;
+      this.color = colors[Math.floor(Math.random() * colors.length)];
+    }
+    update() { this.x += this.vx; this.y += this.vy; this.alpha -= 0.02; }
+    draw() {
+      ctx.globalAlpha = this.alpha;
+      ctx.fillStyle = this.color;
+      ctx.fillRect(this.x, this.y, this.size, this.size);
+    }
+  }
+  function triggerConfetti(x, y) {
+    for (let i = 0; i < 30; i++) {
+      particles.push(new Particle());
+      particles[particles.length - 1].x = x || canvas.width / 2;
+      particles[particles.length - 1].y = y || canvas.height / 2;
+    }
+    animateConfetti();
+  }
+  function animateConfetti() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    particles.forEach((p, i) => {
+      p.update(); p.draw();
+      if (p.alpha <= 0) particles.splice(i, 1);
     });
+    if (particles.length > 0) requestAnimationFrame(animateConfetti);
+  }
+  document.addEventListener("click", (e) => {
+    if (e.target.closest(".btn")) {
+      const rect = e.target.closest(".btn").getBoundingClientRect();
+      triggerConfetti(rect.left + rect.width / 2, rect.top + rect.height / 2);
+    }
   });
 })();
+
+// ── Nav link chip hover effect ──────────────────────────────────────
+document.querySelectorAll(".chip").forEach((chip) => {
+  chip.addEventListener("mouseenter", () => {
+    chip.style.boxShadow = "0 0 16px rgba(34,211,238,0.6)";
+  });
+  chip.addEventListener("mouseleave", () => {
+    chip.style.boxShadow = "";
+  });
+});
