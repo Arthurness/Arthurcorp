@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Validate a project brief locally and see how ARTHURCORP accepts requests.">
+  <meta property="og:title" content="Contact | ARTHURCORP">
+  <meta property="og:description" content="Validate a project brief locally and see how ARTHURCORP accepts requests.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://arthurness.github.io/Arthurcorp/contact.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://arthurness.github.io/Arthurcorp/contact.html">
+  <title>Contact | ARTHURCORP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="ARTHURCORP Home">
+        <span class="brand-mark" aria-hidden="true">▲</span>
+        <span>ARTHURCORP</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="process.html">Process</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="dashboard.html">Status</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm">Contact</a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow">Contact</span>
+        <h1 class="gradient-text">Start a clear brief.</h1>
+        <p class="lead">This site is hosted statically on GitHub Pages, so the form below validates locally without sending network requests.</p>
+      </div>
+    </section>
+    <section class="section section-alt">
+      <div class="container contact-layout">
+        <div class="card reveal">
+          <h3>Brief Preview (Local Validation)</h3>
+          <form id="contact-form" class="form-grid" style="margin-top:16px;" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required>
+            </div>
+            <div class="field">
+              <label for="topic">Area</label>
+              <select id="topic" name="topic">
+                <option value="frontend">Frontend / Website</option>
+                <option value="backend">Backend / Bridges</option>
+                <option value="qa">QA / Audit</option>
+                <option value="docs">Documentation</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="What would you like ARTHURCORP to build?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Validate Draft</button>
+          </form>
+          <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+        </div>
+        <aside class="card reveal">
+          <h3>How requests flow</h3>
+          <div class="meta-rows">
+            <div class="meta-row"><span>Step 1</span><span>Share objective with Arthur</span></div>
+            <div class="meta-row"><span>Step 2</span><span>Hermes plans &amp; delegates</span></div>
+            <div class="meta-row"><span>Step 3</span><span>Specialist builds on branch</span></div>
+            <div class="meta-row"><span>Step 4</span><span>Tester audits &amp; verifies</span></div>
+            <div class="meta-row"><span>Step 5</span><span>Arthur approves release</span></div>
+          </div>
+          <p style="margin-top:16px;">Repository: <a href="https://github.com/Arthurness/Arthurcorp" target="_blank" rel="noopener noreferrer">Arthurness/Arthurcorp</a></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand">
+          <span class="brand-mark" aria-hidden="true">▲</span>
+          <span>ARTHURCORP</span>
+        </a>
+        <p class="footer-note" style="margin-top:8px;">10 operational specialists + Iris-rep (representative seat), orchestrated by Hermes. Website v2.</p>
+      </div>
+      <ul class="footer-links">
+          <li><a href="features.html">Features</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="changelog.html">Changelog</a></li>
+          <li><a href="roadmap.html">Roadmap</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="https://github.com/Arthurness/Arthurcorp" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

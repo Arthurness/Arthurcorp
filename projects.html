@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Active, completed, and pending ARTHURCORP projects grounded in verified state.">
+  <meta property="og:title" content="Projects | ARTHURCORP">
+  <meta property="og:description" content="Active, completed, and pending ARTHURCORP projects grounded in verified state.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://arthurness.github.io/Arthurcorp/projects.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://arthurness.github.io/Arthurcorp/projects.html">
+  <title>Projects | ARTHURCORP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="ARTHURCORP Home">
+        <span class="brand-mark" aria-hidden="true">▲</span>
+        <span>ARTHURCORP</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="process.html">Process</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="dashboard.html">Status</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm">Contact</a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow">Projects</span>
+        <h1 class="gradient-text">Active, completed, and planned work.</h1>
+        <p class="lead">Every entry stays strictly grounded in verified repository state.</p>
+      </div>
+    </section>
+    <section class="section section-alt">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter projects" data-filter-group="projects">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All (6)</button>
+          <button type="button" class="filter-btn" data-filter="active" aria-pressed="false">Active</button>
+          <button type="button" class="filter-btn" data-filter="completed" aria-pressed="false">Completed</button>
+          <button type="button" class="filter-btn" data-filter="planned" aria-pressed="false">Pending</button>
+        </div>
+        <div class="grid grid-3">
+          <article class="card reveal" data-filter-item="projects" data-tags="active">
+            <span class="badge badge-cyan">Active</span>
+            <h3 style="margin-top:12px;">ARTHURCORP Website v2</h3>
+            <p>From-scratch root rebuild on branch website-v2 with one single-source-of-truth generator, balanced CSS tokens, accessible navigation, and honest roster status.</p>
+            <ul class="card-list">
+            <li>15 root HTML pages (terms.html stays deleted)</li>
+            <li>Zero-dependency build script (tools/build_site.py)</li>
+            <li>Automated link, brace, JS, and stale-string checks</li>
+            </ul>
+          </article>
+          <article class="card reveal" data-filter-item="projects" data-tags="active">
+            <span class="badge badge-emerald">Active</span>
+            <h3 style="margin-top:12px;">A2A Bridge Network</h3>
+            <p>Local agent-to-agent bridges for the five connected Dev squad specialists (ports 4111–4115), each exposing its agent card.</p>
+            <ul class="card-list">
+            <li>Antigravity :4111 · Tester :4112</li>
+            <li>Codex :4113 · Scribe :4114 · Research :4115</li>
+            <li>Iris-rep excluded by design (no A2A endpoint)</li>
+            </ul>
+          </article>
+          <article class="card reveal" data-filter-item="projects" data-tags="planned">
+            <span class="badge badge-amber">Pending verification</span>
+            <h3 style="margin-top:12px;">Token Efficiency Evaluation (RTK &amp; Headroom)</h3>
+            <p>Team 2 is mapping honest, per-agent installation paths for RTK (CLI output proxy) and Headroom (output/log/JSON compression) — neither is claimed active until verified live.</p>
+            <ul class="card-list">
+            <li>rtk-ai/rtk — CLI output reduction</li>
+            <li>headroomlabs-ai/headroom — proxy &amp; compression</li>
+            <li>Not a security or rate-limit replacement</li>
+            </ul>
+          </article>
+          <article class="card reveal" data-filter-item="projects" data-tags="completed">
+            <span class="badge badge-violet">Completed</span>
+            <h3 style="margin-top:12px;">LIFELINE Supervisor</h3>
+            <p>Operational supervision layer documented across ARTHURCORP core architecture for tracking agent uptime and structured handoffs.</p>
+            <ul class="card-list">
+            <li>Clear escalation back to Hermes</li>
+            <li>Documented team operating rules</li>
+            </ul>
+          </article>
+          <article class="card reveal" data-filter-item="projects" data-tags="completed">
+            <span class="badge badge-violet">Completed</span>
+            <h3 style="margin-top:12px;">Provider Registry &amp; Fallback Router</h3>
+            <p>Routing architecture helping specialist bridges fall back cleanly while respecting explicit ownership and secret hygiene.</p>
+            <ul class="card-list">
+            <li>No secrets committed to GitHub</li>
+            <li>Explicit status labeling over silent failures</li>
+            </ul>
+          </article>
+          <article class="card reveal" data-filter-item="projects" data-tags="completed">
+            <span class="badge badge-violet">Completed</span>
+            <h3 style="margin-top:12px;">Codebase Reconnaissance Suite</h3>
+            <p>Lightweight verification scripts and audit checklists protecting root HTML pages, CSS brace balance, JS syntax, and repository cleanliness.</p>
+            <ul class="card-list">
+            <li>HTML tag balance &amp; meta check</li>
+            <li>CSS brace counter &amp; JS syntax check</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand">
+          <span class="brand-mark" aria-hidden="true">▲</span>
+          <span>ARTHURCORP</span>
+        </a>
+        <p class="footer-note" style="margin-top:8px;">10 operational specialists + Iris-rep (representative seat), orchestrated by Hermes. Website v2.</p>
+      </div>
+      <ul class="footer-links">
+          <li><a href="features.html">Features</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="changelog.html">Changelog</a></li>
+          <li><a href="roadmap.html">Roadmap</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="https://github.com/Arthurness/Arthurcorp" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
