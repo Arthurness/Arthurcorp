@@ -254,7 +254,7 @@ def render_page(filename: str, title: str, description: str, body: str) -> str:
   <title>{e(title)}</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -263,7 +263,7 @@ def render_page(filename: str, title: str, description: str, body: str) -> str:
   <header class="site-header">
     <div class="container nav-wrap">
       <a href="index.html" class="brand" aria-label="ARTHURCORP Home">
-        <span class="brand-mark" aria-hidden="true">▲</span>
+        <span class="brand-mark" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 2L14 13H2L8 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
         <span>ARTHURCORP</span>
       </a>
       <nav aria-label="Primary">
@@ -273,7 +273,7 @@ def render_page(filename: str, title: str, description: str, body: str) -> str:
       </nav>
       <div class="nav-actions">
         <a href="contact.html" class="btn btn-primary btn-sm">Contact</a>
-        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">☰</button>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg></button>
       </div>
     </div>
   </header>
@@ -286,7 +286,7 @@ def render_page(filename: str, title: str, description: str, body: str) -> str:
     <div class="container footer-grid">
       <div>
         <a href="index.html" class="brand">
-          <span class="brand-mark" aria-hidden="true">▲</span>
+          <span class="brand-mark" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 2L14 13H2L8 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
           <span>ARTHURCORP</span>
         </a>
         <p class="footer-note" style="margin-top:8px;">10 operational specialists + Iris-rep (representative seat), orchestrated by Hermes. Website v2.</p>

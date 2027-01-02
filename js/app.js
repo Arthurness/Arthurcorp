@@ -5,7 +5,7 @@
   const navToggle = document.querySelector(".nav-toggle");
   const navLinks = document.querySelector(".nav-links");
 
-  // Sticky header elevation
+  // Sticky header border/surface transition on scroll
   if (header) {
     const syncScroll = () => {
       header.classList.toggle("scrolled", window.scrollY > 12);
@@ -41,26 +41,43 @@
     });
   }
 
-  // Scroll reveal animation with reduced-motion fallback
+  // Progressive scroll reveal (option 1):
+  // CSS keeps .reveal visible by default so JS-disabled or 404ing app.js
+  // never hides content. Only below-the-fold elements opt into .will-reveal
+  // at runtime and transition to .is-visible on intersect.
   const reveals = document.querySelectorAll(".reveal");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (reveals.length > 0) {
-    if (reducedMotion || !("IntersectionObserver" in window)) {
-      reveals.forEach((el) => el.classList.add("is-visible"));
-    } else {
+  if (reveals.length > 0 && !reducedMotion && "IntersectionObserver" in window) {
+    const foldLine = window.innerHeight * 0.96;
+    const toObserve = [];
+
+    reveals.forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top >= foldLine) {
+        el.classList.add("will-reveal");
+        toObserve.push(el);
+      } else {
+        el.classList.add("is-visible");
+      }
+    });
+
+    if (toObserve.length > 0) {
       const observer = new IntersectionObserver(
         (entries) => {
           entries.forEach((entry) => {
             if (entry.isIntersecting) {
               entry.target.classList.add("is-visible");
+              entry.target.classList.remove("will-reveal");
               observer.unobserve(entry.target);
             }
           });
         },
         { threshold: 0.08 }
       );
-      reveals.forEach((el) => observer.observe(el));
+      toObserve.forEach((el) => observer.observe(el));
     }
+  } else {
+    reveals.forEach((el) => el.classList.add("is-visible"));
   }
 
   // Generic filter bars (used on team.html and projects.html)
@@ -88,14 +105,24 @@
   if (form && statusEl) {
     form.addEventListener("submit", (event) => {
       event.preventDefault();
-      const name = (form.querySelector("#name")?.value || "").trim();
-      const email = (form.querySelector("#email")?.value || "").trim();
-      const message = (form.querySelector("#message")?.value || "").trim();
+      const nameInput = form.querySelector("#name");
+      const emailInput = form.querySelector("#email");
+      const messageInput = form.querySelector("#message");
+      const name = (nameInput?.value || "").trim();
+      const email = (emailInput?.value || "").trim();
+      const message = (messageInput?.value || "").trim();
 
       statusEl.className = "form-status show";
       if (!name || !email || !message) {
         statusEl.classList.add("error");
         statusEl.textContent = "Please fill in your name, email, and message.";
+        return;
+      }
+
+      if (emailInput && !emailInput.validity.valid) {
+        statusEl.classList.add("error");
+        statusEl.textContent = "Please enter a valid email address.";
+        emailInput.focus();
         return;
       }
 
